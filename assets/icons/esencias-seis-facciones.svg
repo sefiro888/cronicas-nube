@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 24">
+  <title>Propuestas de símbolos para las seis esencias</title>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7">
+    <!-- Ceniza: huella de guerra y brasa. -->
+    <g transform="translate(0)"><path stroke="#f1b36e" d="M12 2C8 7 7 10 7 13a5 5 0 0 0 10 0c0-3-2-6-5-11Z"/><path stroke="#f6e4c0" d="M9 12v-2m2 2V8m2 4V8m2 4v-2M9 15c1-2 5-2 6 0"/></g>
+    <!-- Bruma: farol y espiral. -->
+    <g transform="translate(24)"><path stroke="#a2e5d4" d="M9 8h6l-1 7h-4L9 8Zm1-2h4m-2 0V4m-2 11h4"/><path stroke="#8cc9bf" d="M19 10a8 8 0 1 0-2 8m-1-2c-1 2-3 3-5 3"/></g>
+    <!-- Micelio: nudo y tres filamentos. -->
+    <g transform="translate(48)"><circle cx="12" cy="12" r="2.5" stroke="#efdca4"/><path stroke="#bd9ae7" d="M12 9.5V4m-2.2 9.3L5 17m9.2-3.7L19 17M9 4h6M3.5 15.5 5 17l-.5 2M20.5 15.5 19 17l.5 2"/></g>
+    <!-- Umbral: llave bajo un arco. -->
+    <g transform="translate(72)"><path stroke="#dcae70" d="M5 19v-8a7 7 0 0 1 14 0v8M8 19v-8a4 4 0 0 1 8 0v8"/><circle cx="12" cy="11" r="1.5" stroke="#f4dfaf"/><path stroke="#f4dfaf" d="M12 12.5V18m0-2h2"/></g>
+    <!-- Horizonte: flecha y viento. -->
+    <g transform="translate(96)"><path stroke="#edc477" d="M4 17c4-2 12-2 16 0M3 20c5-2 13-2 18 0M12 3v11m-4-4 4-7 4 7m-4 4 3-3"/></g>
+    <!-- Laberinto: astas y senda angular. -->
+    <g transform="translate(120)"><path stroke="#e8aa72" d="M5 5c0 4 2 6 4 6M19 5c0 4-2 6-4 6"/><path stroke="#f2d29e" d="M9 7v11h6v-4h-3V9h3"/></g>
+  </g>
+</svg>
